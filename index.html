@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Cony兔兔本</title><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><link href="styles.css" rel="stylesheet"></head>
+<body>
+<header class="header"><div class="logo">🐰</div><div class="title">🩷 Cony兔兔本</div></header>
+<main class="main">
+  <section class="controls"><input id="search" placeholder="搜尋名字、電話、備註..." /><div class="ctrls"><button id="addBtn">＋ 新增</button><button id="importBtn">匯入</button><button id="exportBtn">匯出</button><div id="trash" class="trash">🗑️</div></div></section>
+  <section id="grid" class="grid"></section>
+  <div id="empty" class="empty">尚無客戶，請新增一筆。</div>
+</main>
+
+<div id="modal" class="modal hidden"><div class="card">
+  <h3 id="modalTitle">新增客戶</h3>
+  <label>名字<input id="name"/></label>
+  <label>電話<input id="phone"/></label>
+  <label>出生年月日 (YYYY/MM/DD)<input id="bday" placeholder="2019/10/01"/></label>
+  <label>備註<textarea id="notes"></textarea></label>
+  <div class="ver">版本：
+    <label><input type="checkbox" id="v_pre"/>學前</label>
+    <label><input type="checkbox" id="v_basic"/>初階</label>
+    <label><input type="checkbox" id="v_adv"/>進階</label>
+  </div>
+  <div class="colors">標記顏色：
+    <button class="color" data-color="">無</button>
+    <button class="color" data-color="pink">粉</button>
+    <button class="color" data-color="yellow">黃</button>
+    <button class="color" data-color="blue">藍</button>
+    <button class="color" data-color="green">綠</button>
+    <button class="color" data-color="purple">紫</button>
+  </div>
+  <div class="actions"><button id="saveBtn">儲存</button><button id="cancelBtn">取消</button></div>
+</div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
